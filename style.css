@@ -1,0 +1,55 @@
+*{
+    margin:0px;
+    padding:0px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color:pink;
+}
+.container{
+width:700px;
+margin:100px auto 0px;
+
+}
+.contact-list{
+    display:flex;
+    gap:10px;
+    flex-direction:column;
+
+}
+.list-item:nth-child(even){
+    background-attachment: fixed;
+}
+
+.list-item{
+
+    display: flex;
+    gap:10px;
+    img{
+    width:60px;
+    height:60px;
+    object-fit:cover;
+    border-radius:6p;
+    padding:10px;
+    border-radius:7px;
+    }
+
+}
+.item-details{
+    h4{font-size:14px;}
+
+    p{font-size:12px;}
+}
+.list-item:hover{
+    background-color: #333;
+    cursor:pointer;
+}
+.contact-form{
+    display:flex;
+        flex-direction:column;
+        width:300px;
+        gap:10px;
+
+    input{
+        padding:5px;
+        border:1px solid #333;
+    }
+}
